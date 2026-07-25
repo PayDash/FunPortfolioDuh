@@ -33,6 +33,12 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# serena
+.serena/
+
+# local scripts
+run.sh
+
 # vercel
 .vercel
 
